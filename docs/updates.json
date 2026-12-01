@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "url": "https://github.com/marcmayol/kumi-tasks-releases/releases/download/v0.1.1/kumi-tasks-v0.1.1.apk",
-  "sha256": "04dea9b056d6d46576971673240b6cc64ee8ad3c64038887ae212d28173fcc2a",
-  "notas": "Si el flujo de n8n falla, la app lo muestra como error en vez de dejar la lista vacía.",
+  "versionCode": 3,
+  "versionName": "0.2.0",
+  "url": "https://github.com/marcmayol/kumi-tasks-releases/releases/download/v0.2.0/kumi-tasks-v0.2.0.apk",
+  "sha256": "3b93b4600f40918134f1d45a8935f6f7b3b036d46271fba12be75c0b3a4f8d04",
+  "notas": "Ver los cambios de una PR: si Kumi manda el diff, la app lo muestra por ficheros con las líneas añadidas y quitadas en color.",
   "check_horas": 24
 }
