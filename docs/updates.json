@@ -1,1 +1,8 @@
-{}
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "url": "https://github.com/marcmayol/kumi-tasks-releases/releases/download/v0.1.0/kumi-tasks-v0.1.0.apk",
+  "sha256": "fde8609ee1fe87562e5da68b0519639a7a1217c9de3205abf548ee489da3a6de",
+  "notas": "Primera versión: avisos de Kumi (PR, preguntas y tareas terminadas) con Aprobar, Rechazar y Pedir cambios, y alta de tareas.",
+  "check_horas": 24
+}
